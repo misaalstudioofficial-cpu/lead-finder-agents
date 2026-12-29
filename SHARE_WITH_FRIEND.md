@@ -16,7 +16,7 @@ in Dammam, Khobar, Dhahran and Saihat. 96 clinics checked, 14 Tier 1 leads
 `output/lead-finder-testing.xlsx` first — Tier 1 sheet is the shortlist.
 
 Repo: https://github.com/misaalstudioofficial-cpu/lead-finder-agents
-(it's private — send me your GitHub username and I'll invite you)
+(anyone with the link can open it)
 
 Rules we follow: public business info only, no spam, human sends every
 message, $0/free tools, never invent a lead or phone number — every row
