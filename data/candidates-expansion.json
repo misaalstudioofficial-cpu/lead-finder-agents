@@ -1,0 +1,751 @@
+{
+ "intake": "Websites / dental clinics / Al Khobar, Dhahran, Saihat, Saudi Arabia / Tier1 = no website found + rating>=4.3 + reviews>=30",
+ "check_date": "2026-12-30",
+ "note": "Ekleel and Family Dental Clinic reclassified Dammam->Saihat (evidence in notes); Ram Al Buhayrah and Al Saif borderline rows are Dammam city and appear only in merged file.",
+ "candidates": [
+  {
+   "area": "Al Hada",
+   "city": "Al Khobar",
+   "email": "",
+   "name": "Bright Specialist Clinics",
+   "notes": "TIER 1. Listing website field = Instagram only; targeted search found no official website (Threads/Snapchat only). Dental+derma specialist clinics.",
+   "phone": "+966920024428",
+   "rating": 4.4,
+   "reviews": 1981,
+   "socials": [
+    "https://instagram.com/bright_k_1"
+   ],
+   "source_url": "https://yalqa.com/en/p/bright-specialist-clinics-64b08340",
+   "website": "",
+   "website_status": "social_or_form_only"
+  },
+  {
+   "area": "Al Rakah Al Janubiyah",
+   "city": "Al Khobar",
+   "email": "",
+   "name": "JADORE Derma & Laser & Dental (عيادات جادور)",
+   "notes": "TIER 1. Linktree/Salla store only, no official website found in targeted search. Rating conflict: other directories show 4.2/280 and 3.8/29 - not averaged.",
+   "phone": "+966550216603",
+   "rating": 4.3,
+   "reviews": 348,
+   "socials": [
+    "https://linktr.ee/jadore.clinic2022",
+    "https://www.threads.com/@jadore_clinic"
+   ],
+   "source_url": "https://yalqa.com/en/p/eyadat-jadwr-ltb-alasnan-waljldya-wallyzr-jadore-derma-and-7445d0f9",
+   "website": "",
+   "website_status": "social_or_form_only"
+  },
+  {
+   "area": "Al Khobar Al Shamalia",
+   "city": "Al Khobar",
+   "email": "",
+   "name": "Dr Heba Shelbaya's Dental Clinic",
+   "notes": "TIER 1 with caution. Instagram only, no official website found; exa shows 4.9/58. Bio says working at Safwat Al Muhaidib (host clinic has group website) - verify independence before outreach.",
+   "phone": "+966560426113",
+   "rating": 4.9,
+   "reviews": 48,
+   "socials": [
+    "https://www.instagram.com/dr.heba_shelbaya/"
+   ],
+   "source_url": "https://yalqa.com/en/p/dr-heba-shelbaya-s-dental-clinic-eyada-aldktwra-hba-shlbaya-7ac73741",
+   "website": "",
+   "website_status": "social_or_form_only"
+  },
+  {
+   "area": "Al Jisr (Al Aziziyah)",
+   "city": "Al Khobar",
+   "email": "",
+   "name": "Pearl Dental Center",
+   "notes": "Near-miss Tier 2: no website found but rating 4.2 below 4.3 bar. Not Pearl Clinics (store.clinicpearl.com, separate listing).",
+   "phone": "+966138905171",
+   "rating": 4.2,
+   "reviews": 38,
+   "socials": [
+    "https://facebook.com/1129834747171004"
+   ],
+   "source_url": "https://yalqa.com/en/p/pearl-dental-center-57ccd29f",
+   "website": "",
+   "website_status": "none_found"
+  },
+  {
+   "area": "Al Yarmouk",
+   "city": "Al Khobar",
+   "email": "",
+   "name": "Saudi Dental Consultants (الاستشاريين السعوديين لطب الأسنان)",
+   "notes": "Near-miss Tier 2: no website field; LinkedIn homepage = x.com only. Rating below bar (exa 3.9/252).",
+   "phone": "+966557888295",
+   "rating": 4.0,
+   "reviews": 248,
+   "socials": [
+    "https://x.com/sdc_khobar"
+   ],
+   "source_url": "https://yalqa.com/en/p/alastsharyyn-alsewdyyn-ltb-alasnan-6740b179",
+   "website": "",
+   "website_status": "social_or_form_only"
+  },
+  {
+   "area": "Al Aqrabiyah",
+   "city": "Al Khobar",
+   "email": "",
+   "name": "Al Zagzoug Dental Complex (مجمع الزقزوق لطب الأسنان)",
+   "notes": "Near-miss Tier 2: Instagram only, rating below bar. Phone conflict: another directory +966138930004.",
+   "phone": "+966530911999",
+   "rating": 4.0,
+   "reviews": 169,
+   "socials": [
+    "https://www.instagram.com"
+   ],
+   "source_url": "https://wynuh.com/place/%d9%85%d8%ac%d9%85%d8%b9-%d8%a7%d9%84%d8%b2%d9%82%d8%b2%d9%88%d9%82-%d9%84%d8%b7%d8%a8-%d8%a7%d9%84%d8%a3%d8%b3%d9%86%d8%a7%d9%86",
+   "website": "",
+   "website_status": "social_or_form_only"
+  },
+  {
+   "area": "Al Ulaya (Olaya)",
+   "city": "Al Khobar",
+   "email": "",
+   "name": "Central Dental Care",
+   "notes": "Near-miss Tier 2: Instagram only, rating well below bar, phone not in listing snippet.",
+   "phone": "",
+   "rating": 3.7,
+   "reviews": 116,
+   "socials": [
+    "https://instagram.com/centralcare"
+   ],
+   "source_url": "https://yalqa.com/en/p/central-dental-care-35a0f792",
+   "website": "",
+   "website_status": "social_or_form_only"
+  },
+  {
+   "area": "Al Jisr (Al Aziziyah)",
+   "city": "Al Khobar",
+   "email": "",
+   "name": "Clinics Dr. Khalid Ateeq Dental",
+   "notes": "Tier 2: domain exists but bare placeholder page (no clinic info/phone) - redesign lead, not Tier 1. Rating conflicts 4.4/181-194 elsewhere.",
+   "phone": "+966534334422",
+   "rating": 4.5,
+   "reviews": 191,
+   "socials": [
+    "https://www.tiktok.com/@dr_khalidclinics"
+   ],
+   "source_url": "https://yalqa.com/en/p/clinics-dr-khalid-ateeq-dental-333447dc",
+   "website": "https://drkhalidateeq.com/",
+   "website_status": "found"
+  },
+  {
+   "area": "Alkurnaish",
+   "city": "Al Khobar",
+   "email": "info@starssmiledc.com",
+   "name": "Stars Smile Khobar - Prince Turkey branch (عيادات ابتسامة النجوم)",
+   "notes": "Tier 2: branch listing linktree only but group website starssmile.com exists with Khobar branch page. exa 4.6/933.",
+   "phone": "+966138192929",
+   "rating": 4.6,
+   "reviews": 792,
+   "socials": [
+    "https://linktr.ee/starssmile_alkhobar",
+    "https://www.instagram.com/starssmiledc/"
+   ],
+   "source_url": "https://yalqa.com/en/p/eyadat-abtsama-alnjwm-alkhbr-fre-alamyr-trky-c0026a1a",
+   "website": "https://www.starssmile.com/",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Hizam Al Thahabi",
+   "city": "Al Khobar",
+   "email": "",
+   "name": "Alora Dental Clinics",
+   "notes": "Tier 2 has website.",
+   "phone": "+966920013328",
+   "rating": 4.6,
+   "reviews": 383,
+   "socials": [],
+   "source_url": "https://yalqa.com/en/p/eyadat-alwra-ltb-alasnan-alora-dental-clinics-88f10282",
+   "website": "https://alora.sa/",
+   "website_status": "found"
+  },
+  {
+   "area": "Alkurnaish",
+   "city": "Al Khobar",
+   "email": "contact@snanmedical.sa",
+   "name": "Snan Dental Clinics Khobar (عيادات سنان)",
+   "notes": "Tier 2: group website with Khobar branch page.",
+   "phone": "+966920020493",
+   "rating": 4.8,
+   "reviews": 119,
+   "socials": [
+    "https://instagram.com/snandental"
+   ],
+   "source_url": "https://yalqa.com/en/p/eyadat-snan-ltb-alasnan-snan-dental-clinics-77651c26",
+   "website": "https://www.snanmedical.sa/khobar/",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Hizam Al Akhdar",
+   "city": "Al Khobar",
+   "email": "info@vitalia-clinics.com",
+   "name": "Vitalia Dental & Derma Clinics",
+   "notes": "Tier 2 has website. Zavis conflict 4.8/200.",
+   "phone": "+966920032329",
+   "rating": 4.6,
+   "reviews": 260,
+   "socials": [
+    "https://www.instagram.com/vitalia_clinics"
+   ],
+   "source_url": "https://yalqa.com/en/p/vitalia-dental-and-derma-clinics-670df9b2",
+   "website": "https://www.vitalia-clinics.com/",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Rakah Al Janubiyah",
+   "city": "Al Khobar",
+   "email": "lazord.clinic@gmail.com",
+   "name": "Lazord Dental Clinic",
+   "notes": "Tier 2 has website.",
+   "phone": "+966506446664",
+   "rating": 4.7,
+   "reviews": 303,
+   "socials": [
+    "https://www.facebook.com/lazordclinic"
+   ],
+   "source_url": "https://yalqa.com/en/p/lazord-dental-clinic-803d8e8f",
+   "website": "https://lazordclinic.sa/",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Bahar",
+   "city": "Al Khobar",
+   "email": "",
+   "name": "Awj Dental Clinic (عيادات أوج)",
+   "notes": "Tier 2 has website.",
+   "phone": "+966138383113",
+   "rating": 4.7,
+   "reviews": 148,
+   "socials": [],
+   "source_url": "https://yalqa.com/en/p/awj-dental-clinic-eyadat-awj-ltb-alasnan-cb35f47b",
+   "website": "http://awjclinic.sa/",
+   "website_status": "found"
+  },
+  {
+   "area": "Alkurnaish",
+   "city": "Al Khobar",
+   "email": "info@artscienclinic.com",
+   "name": "ART & SCIENCE CLINIC",
+   "notes": "Tier 2 has website.",
+   "phone": "+966549832077",
+   "rating": 4.8,
+   "reviews": 63,
+   "socials": [
+    "https://instagram.com/artscience.ksa"
+   ],
+   "source_url": "https://yalqa.com/en/p/art-and-science-clinicart-and-sayns-48ab8ca7",
+   "website": "https://artscienclinic.com/",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Ulaya (Olaya)",
+   "city": "Al Khobar",
+   "email": "",
+   "name": "Dr Anas Taher / MedArt Clinics",
+   "notes": "Tier 2: personal listing Instagram only but MedArt group website exists (also medart.com.sa).",
+   "phone": "+966565464684",
+   "rating": 4.9,
+   "reviews": 479,
+   "socials": [
+    "https://instagram.com/dr.anas.7",
+    "https://www.instagram.com/medartclinic.kh"
+   ],
+   "source_url": "https://yalqa.com/en/p/dr-anas-taher-medart-clinics-d-ans-tahr-eyadat-myd-art-1ba0dc09",
+   "website": "https://www.medartclinics.com/",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Hizam Al Akhdar",
+   "city": "Al Khobar",
+   "email": "",
+   "name": "Dr Firas Salaas Invisalign Clinic",
+   "notes": "Tier 2: no personal website in listing but he is Executive Director/Medical Director of Cham Clinics group which has website.",
+   "phone": "+966539082939",
+   "rating": 4.9,
+   "reviews": 162,
+   "socials": [],
+   "source_url": "https://yalqa.com/en/p/eyada-d-fras-sles-lltqwym-alshfaf-anfzlayn-dr-firas-diamond-c6f3850a",
+   "website": "https://chamclinics.com",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Hizam Al Thahabi",
+   "city": "Al Khobar",
+   "email": "info@dramalalkibsi.com",
+   "name": "Dr Amal Alkebsi Orthodontic Clinic",
+   "notes": "Tier 2 has website; located at Alora Dental Clinics address.",
+   "phone": "+966553120777",
+   "rating": 4.8,
+   "reviews": 99,
+   "socials": [],
+   "source_url": "https://yalqa.com/en/p/eyada-d-aml-alkbsy-ltqwym-alasnan-wjraha-alwja-walfkyn-dr-a4bbb6bf",
+   "website": "https://www.dramalalkibsi.com/",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Aqrabiyah",
+   "city": "Al Khobar",
+   "email": "info@majaldental.com",
+   "name": "Majal Dental Clinics (مجمع مجال الأسنان)",
+   "notes": "Tier 2 has website.",
+   "phone": "+966138979922",
+   "rating": 4.5,
+   "reviews": 538,
+   "socials": [
+    "https://instagram.com/majaldental"
+   ],
+   "source_url": "https://yalqa.com/p/mjme-mjal-alasnan-altby-majal-dental-clinics-ad65b9d0",
+   "website": "https://majaldental.com/",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Rawabi",
+   "city": "Al Khobar",
+   "email": "info@siwakdental.com",
+   "name": "Siwak Dental Complex (مجمع سواك)",
+   "notes": "Tier 2 has website. Top-rated conflict 4.5/183.",
+   "phone": "+966555908585",
+   "rating": 4.5,
+   "reviews": 176,
+   "socials": [],
+   "source_url": "https://yalqa.com/en/p/siwak-dental-complex-mjme-swak-ltb-alasnan-91639ad2",
+   "website": "https://siwakdental.com/",
+   "website_status": "found"
+  },
+  {
+   "name": "مجمع عيادات القمة لطب الأسنان والجلدية والليزر (Al Qimmah Clinics)",
+   "city": "Dhahran",
+   "area": "Al Qusur",
+   "rating": 4.9,
+   "reviews": 1,
+   "phone": "+966138406555",
+   "email": "",
+   "website": "https://forms.gle/uEurVf2BD8DVXcb77",
+   "website_status": "social_or_form_only",
+   "socials": [],
+   "source_url": "https://2pos.city/2712/9158",
+   "notes": "Tier2 near-miss, NOT verified Tier1: listing website is only a Google Form; old directories list qemahclinic.com/alqimmah.com.sa (alqimmah.sa shows empty index). Rating/reviews conflict: 4.9/1 here vs 328 reviews with no rating on niche6en.price-ksa.com - cannot verify >=4.3 AND >=30 together. Other phones +966550998859/+966920008279."
+  },
+  {
+   "name": "Specialized Dental Clinic",
+   "city": "Dhahran",
+   "area": "Al Dawhah Al Janubiyah",
+   "rating": 4.0,
+   "reviews": 3,
+   "phone": "",
+   "email": "",
+   "website": "",
+   "website_status": "none_found",
+   "socials": [],
+   "source_url": "https://www.zavis.ai/sa/directory/khobar/dental/specialized-dental-clinic",
+   "notes": "Tier2: no website/phone found in targeted search; fails rating+reviews. Possibly same site as Safwat Al Muhaideb (near-identical coordinates)."
+  },
+  {
+   "name": "Dr Rana Hemdan",
+   "city": "Dhahran",
+   "area": "Al Dawhah Al Janubiyah",
+   "rating": null,
+   "reviews": 0,
+   "phone": "+966534709700",
+   "email": "",
+   "website": "",
+   "website_status": "none_found",
+   "socials": [],
+   "source_url": "https://maps.yango.com/en-sa/org/164855640064/",
+   "notes": "Tier2: no reviews, no website found in targeted search; same Abdullah Ibn Abbas St address/coords as Safwat Al Muhaideb - may be practitioner listing inside it."
+  },
+  {
+   "name": "Padi Clinic - Dammam عيادات بداية الطفل لطب أسنان الأطفال (Hajar branch)",
+   "city": "Dhahran",
+   "area": "Hajar",
+   "rating": 1.0,
+   "reviews": 1,
+   "phone": "+966549653630",
+   "email": "",
+   "website": "padiclinic.com",
+   "website_status": "found",
+   "socials": [
+    "https://instagram.com/padiclinic"
+   ],
+   "source_url": "https://yalqa.com/en/p/padi-clinic-dammam-eyadat-bdaya-altfl-ltb-asnan-alatfal-389e8ab7",
+   "notes": "Tier2: brand website/Instagram exist; branch rating conflict 1.0/1 (Yalqa/exa) vs 1.0/10 (wynuh). Saihat branch is separate, not Dhahran."
+  },
+  {
+   "name": "عيادات فلاكس الطبي الظهران (Flax Clinics)",
+   "city": "Dhahran",
+   "area": "Al Qusur",
+   "rating": 4.7,
+   "reviews": 249,
+   "phone": "+966599801719",
+   "email": "",
+   "website": "https://www.flaxclinics.com/",
+   "website_status": "found",
+   "socials": [
+    "https://www.tiktok.com/@flaxclinics"
+   ],
+   "source_url": "https://exa.ai/library/place/fz24v2hrtjh",
+   "notes": "Tier2: meets rating/reviews but has real website. Some directories mislabel city Dammam; address Al Qusur 34247."
+  },
+  {
+   "name": "True Blue | عيادات تروبلو للأسنان",
+   "city": "Dhahran",
+   "area": "KFUPM / Al Jamea",
+   "rating": 4.8,
+   "reviews": 254,
+   "phone": "+966136641444",
+   "email": "info@tblue.co",
+   "website": "https://tblue.co/ar/",
+   "website_status": "found",
+   "socials": [
+    "https://linkedin.com/company/tblueco"
+   ],
+   "source_url": "https://yalqa.com/en/p/true-blue-eyadat-trwblw-llasnan-1b774d84",
+   "notes": "Tier2: meets rating/reviews but has real website. Review count varies 234-254 by source/date."
+  },
+  {
+   "name": "عيادة الدكتور عبدالرحمن بن يحيا لطب الأسنان",
+   "city": "Dhahran",
+   "area": "Hajar",
+   "rating": 5.0,
+   "reviews": 40,
+   "phone": "+966538588580",
+   "email": "Dr.binyahya@gmail.com",
+   "website": "https://www.drbinyahya.com/",
+   "website_status": "found",
+   "socials": [
+    "https://instagram.com/drbinyahya"
+   ],
+   "source_url": "https://wynuh.com/place/%d8%b9%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%af%d9%83%d8%aa%d9%88%d8%b1-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d8%b1%d8%ad%d9%85%d9%86-%d8%a8%d9%86-%d9%8a%d8%ad%d9%8a%d8%a7-%d9%84%d8%b7%d8%a8-%d8%a7%d9%84",
+   "notes": "Tier2: was in Dammam run per brief; has website drbinyahya.com (also drbyclinic.com listed). Do not re-add as Tier1."
+  },
+  {
+   "name": "Ram Clinics | عيادات رام - الدوحة",
+   "city": "Dhahran",
+   "area": "Al Qusur",
+   "rating": 4.0,
+   "reviews": 1225,
+   "phone": "+966138163550",
+   "email": "",
+   "website": "ramclinics.net",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://yalqa.com/en/p/ram-clinics-eyadat-ram-476f122a",
+   "notes": "Tier2: brand website; rating below 4.3 (conflicts: 2.8/53 arabplaces, 4.5/34 Yango). Unified 920020011."
+  },
+  {
+   "name": "صفوة المهيدب لطب الأسنان الظهران (Safwat Al Muhaideb)",
+   "city": "Dhahran",
+   "area": "Al Dawhah Al Janubiyah",
+   "rating": 4.1,
+   "reviews": 616,
+   "phone": "+966555017674",
+   "email": "",
+   "website": "https://almuhadeb-lp.com/dhran/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/fqhfy48pm11",
+   "notes": "Tier2: brand website safwatalmuhaideb.com also; rating below 4.3."
+  },
+  {
+   "name": "مجمع الدوحة الطبي (Doha Medical Complex)",
+   "city": "Dhahran",
+   "area": "Al Dawhah Al Janubiyah",
+   "rating": 4.2,
+   "reviews": 3280,
+   "phone": "+966920008085",
+   "email": "dmc-operation@ramclinics.com",
+   "website": "https://dohaclinics.sa/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/nmbp5767vbh",
+   "notes": "Tier2: general complex with dental dept; website found; rating below 4.3 (4.1/2563 Zavis). Ram group."
+  },
+  {
+   "name": "مجمع ريادة الظهران الطبي (Riyada Dhahran Medical Complex)",
+   "city": "Dhahran",
+   "area": "Al Jamea",
+   "rating": 3.6,
+   "reviews": 354,
+   "phone": "+966568172011",
+   "email": "",
+   "website": "https://riyadaclinics.com/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/xt1kwgyp09c",
+   "notes": "Tier2: dental dept; website found; rating below 4.3."
+  },
+  {
+   "name": "مجمع الفارابي الطبي الدوحه (Al Faraby Medical Center)",
+   "city": "Dhahran",
+   "area": "Al Dawhah Al Janubiyah",
+   "rating": 3.0,
+   "reviews": 486,
+   "phone": "+966920016506",
+   "email": "",
+   "website": "http://www.faraby.net/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/dkmkt1w2kt5",
+   "notes": "Tier2: dental clinic in complex; group website; rating below 4.3."
+  },
+  {
+   "name": "Aramco Johns Hopkins dental clinic",
+   "city": "Dhahran",
+   "area": "Gharb Al Dhahran",
+   "rating": 3.5,
+   "reviews": 74,
+   "phone": "+9668003054444",
+   "email": "",
+   "website": "jhah.com",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://yalqa.com/en/p/aramco-johns-hopkins-dental-clinic-f8a7cd9c",
+   "notes": "Tier2: institutional/Aramco, website found, rating below 4.3; not a realistic website-sale lead."
+  },
+  {
+   "area": "Ghirnatah, King Abdulaziz St, Saihat 32434",
+   "city": "Saihat",
+   "email": "",
+   "name": "Ekleel Dental Clinic (عيادات إكليل لطب الأسنان)",
+   "notes": "TIER 1. RECLASSIFY from Dammam run to Saihat, do not double count. City evidence: Yalqa address itself 'Ghirnatah, Saihat 32434' despite area label 'Ghirnatah, Dammam' (https://yalqa.com/en/p/ekleel-dental-clinic-6a12660a); Places details place_id 979988920664939 city=سيهات postal 32434; imdent 'غرناطة, سيهات 32434' 5.0/129; jehat.net offer post 'الموقع: سيهات، بالقرب من مدارس رند'. Rating conflicts not averaged: exa 5.0/133, imdent 5.0/129, Yalqa 5.0/117. Website re-verified: listing website is Instagram only + wa.me booking; targeted search found no official site. Alt phone +966135013378 on Yango.",
+   "phone": "+966549486159",
+   "rating": 5.0,
+   "reviews": 133,
+   "socials": [
+    "https://www.instagram.com/ekleelclinic"
+   ],
+   "source_url": "https://exa.ai/library/place/2ywbbjdlztn",
+   "website": "",
+   "website_status": "social_or_form_only"
+  },
+  {
+   "area": "Ghirnatah, Omar Bin Abdulaziz St, Saihat 32434",
+   "city": "Saihat",
+   "email": "familycclinc@gmail.com",
+   "name": "عيادة الأسرة الجميلة الطبية - لطب الأسنان (Family Dental Clinic)",
+   "notes": "TIER 1. RECLASSIFY from Dammam run to Saihat, do not double count. City evidence: Yalqa address 'OMAR IBN ABDULAZIZ ST ... سيهات 32434' despite area label Dammam (https://yalqa.com/en/p/eyada-alasra-aljmyla-altbya-ltb-alasnan-0c2ef80e); exa Area=Sayhat, Ghirnatah 32434; LinkedIn company 'Family dental Clinic: Based in Saihat, Eastern, Saudi Arabia'; reviewsaudi/arabplaces address ends سيهات. Rating conflicts: exa 4.8/192 (newer exa snippet 4.8/197), Yalqa 4.9/189. Phone +966549471094 from Dammam run; Yango lists +966534788816 for Al Jamila Family Medical Dental Clinic, Ghirnatah, Saihat - conflict, verify before outreach. Email from public LinkedIn recruitment post snippet. Website re-verified: no website/social link on listings, targeted Arabic/English search found only LinkedIn - none_found.",
+   "phone": "+966549471094",
+   "rating": 4.8,
+   "reviews": 192,
+   "socials": [
+    "https://ae.linkedin.com/posts/family-dental-clinic-878384263_%D8%B9%D8%B1%D9%88%D8%B6%D9%86%D8%A7-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D9%85%D8%B1%D9%88%D8%B1-%D8%B9%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9-activity-7191489665055539201-V5qz"
+   ],
+   "source_url": "https://exa.ai/library/place/dxm123js5h6",
+   "website": "",
+   "website_status": "none_found"
+  },
+  {
+   "area": "Al Khaleej (الخليج), Saihat 32451",
+   "city": "Saihat",
+   "email": "",
+   "name": "مجمع دينتيس لطب الأسنان Dentes Clinics",
+   "notes": "TIER 1. No website/social on exa/Yalqa/imdent listings; targeted search found only directories + LinkedIn staff post (Saihat) and unrelated Dentes Clinic Madurai, India - do not confuse. Rating conflicts: exa 5.0/46, imdent 5.0/41, Yalqa 5.0/28 (older). Yalqa area label says Dammam but address Saihat 32451.",
+   "phone": "+966133440111",
+   "rating": 5.0,
+   "reviews": 46,
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/j844ml7v4kh",
+   "website": "",
+   "website_status": "none_found"
+  },
+  {
+   "area": "Al Khalij / Al Kawthar, Khaleej Rd, Saihat 32451",
+   "city": "Saihat",
+   "email": "",
+   "name": "Padi Clinic عيادات بداية الطفل لطب أسنان الأطفال - سيهات",
+   "notes": "TIER 1 (pediatric dental). Listing website is Instagram only. Caution: LinkedIn/company directories list homepage padiclinic.com, but fetching https://padiclinic.com/ failed DNS/connection in this run - domain appears dead/unresolving, so no live official website found; re-check before outreach. Rating conflicts: exa 4.6/536, Yalqa 4.6/509, imdent 4.6/493. Area label conflict Al Khalij vs Al Kawthar (same Khaleej Rd address). Alt landline +966138384440 on LinkedIn.",
+   "phone": "+966501163444",
+   "rating": 4.6,
+   "reviews": 536,
+   "socials": [
+    "https://instagram.com/padiclinic",
+    "https://facebook.com/321823951998517"
+   ],
+   "source_url": "https://exa.ai/library/place/nt0s4yln79l",
+   "website": "",
+   "website_status": "social_or_form_only"
+  },
+  {
+   "area": "Al Kawthar, 8201-8221 Khaleej Rd, Saihat 32431",
+   "city": "Saihat",
+   "email": "",
+   "name": "HealthMe (مجمع فراشة الحياة الطبي)",
+   "notes": "TIER 2 - website domain found. Medical center with dental (pediatric dental reviews); current exa/Yalqa listing shows only wa.me/no website, but reviewsaudi/near-place/LinkedIn list www.healthme.care as homepage - live status not confirmed in this run, so not counted Tier 1. Rating 4.5/41 exa, 4.5/42 dalilsa.",
+   "phone": "+966565224911",
+   "rating": 4.5,
+   "reviews": 41,
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/rzvvxp13wr5",
+   "website": "https://www.healthme.care",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Zuhur, Omar Ibn Abdul Aziz St, Saihat 32437",
+   "city": "Saihat",
+   "email": "tabassamplus@gmail.com",
+   "name": "مجمع تبسم بلس الطبي (Tabassem Plus Medical Center)",
+   "notes": "TIER 2 - official website found. Multi-specialty incl. dental. Instagram handle as shown on Yalqa (@tabasmplusclinic).",
+   "phone": "+966556686180",
+   "rating": 4.7,
+   "reviews": 1269,
+   "socials": [
+    "https://www.instagram.com/tabasmplusclinic"
+   ],
+   "source_url": "https://exa.ai/library/place/gc9s2h69559",
+   "website": "https://tabassem.com/",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Ghadir, Gulf Rd, Saihat 32451",
+   "city": "Saihat",
+   "email": "",
+   "name": "مجمع الدر الطبي التخصصي (Aldorr Specialist Medical Center)",
+   "notes": "TIER 2 - official website found. Medical center incl. dentistry. Rating conflicts: exa 4.8/641, Yalqa 4.8/630, wynuh 4.8/485.",
+   "phone": "+966920013045",
+   "rating": 4.8,
+   "reviews": 641,
+   "socials": [
+    "https://www.instagram.com/aldorrmed"
+   ],
+   "source_url": "https://exa.ai/library/place/1s1z9dzf25b",
+   "website": "https://www.aldorrmed.com/",
+   "website_status": "found"
+  },
+  {
+   "area": "Qurtoba/Qurtubah, Khaleej Rd, Saihat",
+   "city": "Saihat",
+   "email": "info@rawnaqcomplex.com",
+   "name": "مجمع البشرة الجميلة الطبي (Rawnaq Medical Complex - Saihat branch)",
+   "notes": "TIER 2 - brand website found (Rawnaq). Branch row: official site lists Saihat branch Qurtubah/Khaleej Rd 0138325934 (another page says Al Khaleej district); exa listing under Bashra Jamila name, area 'Inak, Qurtoba 31911', phone +966502144040, wa.me only - name/area/phone conflicts, dental at this specific listing not confirmed (laser/hydrafacial), brand offers dental. Verify branch identity before any use.",
+   "phone": "+966138325934",
+   "rating": 4.6,
+   "reviews": 635,
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/1700xwrdcp8",
+   "website": "https://www.rawnaqcomplex.com/",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Firdaws, Abdullah Ibn Rabiah St, Saihat 32434",
+   "city": "Saihat",
+   "email": "info@madlouhmc.com.sa",
+   "name": "Al Madlouh Medical Complex (مجمع المدلوح الطبي)",
+   "notes": "TIER 2 - website found + rating below 4.3. Hospital/medical complex incl. dentistry. Also listed madlouh.com.sa. Rating conflicts: exa 3.9/1527, Yalqa 3.8/1291, dalilsa 3.4/931.",
+   "phone": "+966920014603",
+   "rating": 3.9,
+   "reviews": 1527,
+   "socials": [
+    "https://www.facebook.com/1805462609665372"
+   ],
+   "source_url": "https://exa.ai/library/place/k0mb826dm6y",
+   "website": "https://madlouhmc.com.sa/",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Muhammadiyah, 9026-8988 Khaleej Rd, Saihat",
+   "city": "Saihat",
+   "email": "",
+   "name": "عيادات المهيدب للاسنان (AlMuhaidib Dental Clinics - Saihat)",
+   "notes": "TIER 2 - brand website found + only 15 reviews on this listing (<30). Branch of AlMuhaidib chain.",
+   "phone": "+966555041061",
+   "rating": 4.3,
+   "reviews": 15,
+   "socials": [],
+   "source_url": "https://sa.arabplaces.com/eastern-region/868421",
+   "website": "https://almuhaidibclinics.com/out/contact",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Muntazah, 7204 King Abdulaziz Rd, Saihat 32452",
+   "city": "Saihat",
+   "email": "",
+   "name": "عيادات شركة أمين عبدالله الشيخ ناصر للأسنان (Dental Care)",
+   "notes": "TIER 2 near-miss - Instagram only but rating 4.1 (<4.3) and TEMPORARILY CLOSED per Yalqa/Places. Rating conflicts: Yalqa 4.1/96, imdent 4.1/56. Alt phone +966138392508 in older directories. Do not outreach while closed.",
+   "phone": "+966138392417",
+   "rating": 4.1,
+   "reviews": 96,
+   "socials": [
+    "http://www.instagram.com/xdentalcarex/"
+   ],
+   "source_url": "https://yalqa.com/en/p/eyadat-shrka-amyn-ebdallh-alshykh-nasr-llasnan-9ab11d60",
+   "website": "",
+   "website_status": "social_or_form_only"
+  },
+  {
+   "area": "Al Muntazah / Al Jamiyah, King Abdulaziz St, Saihat 32452",
+   "city": "Saihat",
+   "email": "",
+   "name": "مجمع عيادات طب اسنان سيهات (Saihat Dental Clinics Complex)",
+   "notes": "TIER 2 - no rating/reviews found in public sources searched, website status unknown (none found, not verified enough for Tier 1). Area conflict Al Muntazah (near-place) vs Al Jamiyah (sahateeaghla). Related listing مستوصف طب اسنان سيهات phone 0138391515 may be same/related - unresolved.",
+   "phone": "+966138391414",
+   "rating": null,
+   "reviews": null,
+   "socials": [],
+   "source_url": "https://sa.near-place.com/mjm-yadat-tb-asnan-syhat-saihat",
+   "website": "",
+   "website_status": "unknown"
+  },
+  {
+   "area": "Al Firdaws, King Abdulaziz St, Saihat",
+   "city": "Saihat",
+   "email": "",
+   "name": "مستوصف خليج سيهات (Khaleej Saihat Polyclinic)",
+   "notes": "TIER 2 - general polyclinic incl. dental per directories; no rating/reviews or website found in sources searched. Alt phones 0138263331 / 0138563331 in directories - conflicts.",
+   "phone": "+966138387407",
+   "rating": null,
+   "reviews": null,
+   "socials": [],
+   "source_url": "https://doctorak.com/sa/center/4423",
+   "website": "",
+   "website_status": "unknown"
+  },
+  {
+   "area": "An Nur, Abu Musa Alansari St, Saihat 32452",
+   "city": "Saihat",
+   "email": "info@alsadiqhospital.com",
+   "name": "مستشفى الصادق (Alsadiq Hospital)",
+   "notes": "TIER 2 - website found + rating 2.8. Hospital with dental clinics department.",
+   "phone": "+966138500160",
+   "rating": 2.8,
+   "reviews": 794,
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/dx0jnxs9gsc",
+   "website": "http://www.alsadiqhospital.com/",
+   "website_status": "found"
+  }
+ ],
+ "borderline_dammam_rows": [
+  {
+   "area": "Al Buhayrah, Khaleej Rd (borderline Saihat/Dammam)",
+   "city": "Dammam",
+   "email": "",
+   "name": "Ram Clinics | عيادات رام (Al Buhayrah)",
+   "notes": "BORDERLINE EXCLUDED from Saihat count - most listings address Al Buhayrah, Dammam (one exa listing area=Sayhat, rating 3.5/175 under Arabic name); website found anyway. Ram brand also marketed as Saihat branch in some directories (Khaleej Rd near Taba Mall).",
+   "phone": "+966138163550",
+   "rating": 4.2,
+   "reviews": 2217,
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/yl2lm5l1wh2",
+   "website": "https://ramclinics.net/",
+   "website_status": "found"
+  },
+  {
+   "area": "Al Buhayrah, Prince Nayef Bin Abdulaziz Rd, Dammam 31911 (borderline)",
+   "city": "Dammam",
+   "email": "",
+   "name": "Al Saif Medical Center مجمع السيف الطبي",
+   "notes": "BORDERLINE EXCLUDED from Saihat count - address Dammam 31911 in exa/Yalqa/Zavis; some older listings say Al Buhaira, Saihat. Website found, rating below 4.3 on Yalqa 4.1/705 vs exa 4.2/724.",
+   "phone": "+966138383600",
+   "rating": 4.2,
+   "reviews": 724,
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/f5y54ggjhyy",
+   "website": "http://alsaif.med.sa/",
+   "website_status": "found"
+  }
+ ]
+}

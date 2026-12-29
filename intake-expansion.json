@@ -1,0 +1,20 @@
+{
+ "boundaries": [
+  "Public business information only",
+  "No private personal data, no scraping behind logins, no spam",
+  "Outreach drafts only; a human approves and sends",
+  "Never fabricate; every field needs a source URL, missing = not found",
+  "$0 / free tools only"
+ ],
+ "business_type": "dental clinics",
+ "check_date": "2026-12-30",
+ "city": "Al Khobar, Dhahran and Saihat",
+ "country": "Saudi Arabia",
+ "good_lead": {
+  "min_rating": 4.3,
+  "min_reviews": 30,
+  "website": "no website found in listing + web check"
+ },
+ "quantity": 999,
+ "service": "Websites"
+}

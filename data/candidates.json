@@ -1,0 +1,701 @@
+{
+ "intake": "Websites / dental clinics / Dammam, Saudi Arabia / 50 / no website + rating>=4.3 + reviews>=30",
+ "check_date": "2026-12-30",
+ "candidates": [
+  {
+   "name": "Sola Care Dental & Derma Clinics",
+   "area": "Al Aziziyah",
+   "rating": 4.5,
+   "reviews": 2139,
+   "phone": "+966555062831",
+   "email": "",
+   "website": "https://www.instagram.com/sola_clinic_?igsh=eGlkNDFnb3h5b2Fn&utm_source=qr",
+   "website_status": "social_or_form_only",
+   "socials": [
+    "https://www.instagram.com/sola_clinic_?igsh=eGlkNDFnb3h5b2Fn&utm_source=qr"
+   ],
+   "source_url": "https://exa.ai/library/place/0kx9wbhqgyh",
+   "notes": "Listing website field is Instagram only; targeted search found no official site (sola-care.com is a products store, not this clinic)."
+  },
+  {
+   "name": "Durrat Alalami Dammam - مجمع درة العالمي لطب الأسنان",
+   "area": "Uhud",
+   "rating": 4.7,
+   "reviews": 742,
+   "phone": "+966510112200",
+   "email": "",
+   "website": "https://wa.me/966510112200",
+   "website_status": "social_or_form_only",
+   "socials": [],
+   "source_url": "https://saudiarabiadentalrating.com/clinics/durrat-alalami-dammam/",
+   "notes": "Listing website is wa.me; old domain durratalaalmy.com was re-registered by a third party in May 2026 and no longer carries the clinic website (source). Socials not found."
+  },
+  {
+   "name": "مجمع النخبة الوطنية الطبية لطب الأسنان",
+   "area": "Uhud",
+   "rating": 4.8,
+   "reviews": 300,
+   "phone": "+966558507990",
+   "email": "",
+   "website": "https://linktr.ee/national_elite1",
+   "website_status": "social_or_form_only",
+   "socials": [
+    "https://linktr.ee/national_elite1"
+   ],
+   "source_url": "https://yalqa.com/en/p/mjme-alnkhba-alwtnya-altbya-ltb-alasnan-fe148cde",
+   "notes": "Linktree only, no real website found."
+  },
+  {
+   "name": "مجمع توبال لطب الاسنان والجلدية",
+   "area": "Al Manar",
+   "rating": 4.6,
+   "reviews": 786,
+   "phone": "+966920015914",
+   "email": "",
+   "website": "",
+   "website_status": "none_found",
+   "socials": [
+    "https://www.snapchat.com/@tobalclinic"
+   ],
+   "source_url": "https://exa.ai/library/place/0kwn3m20pmk",
+   "notes": "No website in listing; Yango shows forms.gle only. Snapchat verified in search."
+  },
+  {
+   "name": "مجمع بسمات الشرقية الطبي فرع الشاطئ (Eastern Smiles Al Shati)",
+   "area": "Ash Shati Ash Sharqi",
+   "rating": 4.6,
+   "reviews": 1219,
+   "phone": "+966138020167",
+   "email": "",
+   "website": "https://linktr.ee/eastern_smiles",
+   "website_status": "social_or_form_only",
+   "socials": [
+    "https://www.instagram.com/era.doctors/"
+   ],
+   "source_url": "https://exa.ai/library/place/gyhtbd96xm6",
+   "notes": "Linktree only. Brand: Eastern Smiles."
+  },
+  {
+   "name": "eastern smiles medical clinics (Al Nour)",
+   "area": "Al Nour",
+   "rating": 4.4,
+   "reviews": 856,
+   "phone": "+966136636946",
+   "email": "",
+   "website": "https://linktr.ee/eastern_smiles_alnour",
+   "website_status": "social_or_form_only",
+   "socials": [
+    "https://linktr.ee/eastern_smiles_alnour"
+   ],
+   "source_url": "https://exa.ai/library/place/w3lyn482t1d",
+   "notes": "Linktree only. Brand: Eastern Smiles, second branch."
+  },
+  {
+   "name": "Ekleel Dental Clinic",
+   "area": "Ghirnatah",
+   "rating": 5.0,
+   "reviews": 117,
+   "phone": "+966549486159",
+   "email": "",
+   "website": "https://www.instagram.com/ekleelclinic?igsh=MWJzOXIyc2Z6YXBjYg==",
+   "website_status": "social_or_form_only",
+   "socials": [
+    "https://www.instagram.com/ekleelclinic?igsh=MWJzOXIyc2Z6YXBjYg=="
+   ],
+   "source_url": "https://yalqa.com/en/p/ekleel-dental-clinic-6a12660a",
+   "notes": "Instagram only. Note: address is Ghirnatah, Saihat 32434 (Dammam border) though Yalqa lists it under Dammam — confirm location before outreach."
+  },
+  {
+   "name": "عيادة الأسرة الجميلة الطبية - لطب الأسنان",
+   "area": "Omar Bin Abdulaziz St",
+   "rating": 4.9,
+   "reviews": 189,
+   "phone": "+966549471094",
+   "email": "",
+   "website": "",
+   "website_status": "none_found",
+   "socials": [],
+   "source_url": "https://yalqa.com/en/p/eyada-alasra-aljmyla-altbya-ltb-alasnan-0c2ef80e",
+   "notes": "No official website/socials found in targeted check; Saihat/Ghirnatah area per listings — confirm before outreach."
+  },
+  {
+   "name": "قسم أسنان الأطفال",
+   "area": "Al Jalawiyah",
+   "rating": 4.9,
+   "reviews": 42,
+   "phone": "+966138434090",
+   "email": "",
+   "website": "",
+   "website_status": "none_found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/29qrgggmtsr",
+   "notes": "No website/socials found. Caution: name means Pediatric Dentistry Department, likely inside a complex — verify it is an independent clinic before outreach."
+  },
+  {
+   "name": "مجمع عيادات ابتسامة السن الطبي",
+   "area": "Al Mazruiyah",
+   "rating": 4.8,
+   "reviews": 506,
+   "phone": "+966533382802",
+   "email": "",
+   "website": "https://toothsmile.sa/",
+   "website_status": "found",
+   "socials": [
+    "https://facebook.com/416400374888293"
+   ],
+   "source_url": "https://exa.ai/library/place/0rcbcd0rhlp",
+   "notes": "Has website."
+  },
+  {
+   "name": "مجمع مكياس الطبي Mikyas Medical Complex",
+   "area": "Al Tubayshi",
+   "rating": 4.8,
+   "reviews": 777,
+   "phone": "+966505338228",
+   "email": "",
+   "website": "https://mikyasclinics.com/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/bk4wd1803x1",
+   "notes": "Has website. Yalqa shows 734 reviews."
+  },
+  {
+   "name": "Segal Dental",
+   "area": "Al Tubayshi",
+   "rating": 4.6,
+   "reviews": 1326,
+   "phone": "+966920014191",
+   "email": "info@adwaasegal.com",
+   "website": "https://adwaasegal.com/",
+   "website_status": "found",
+   "socials": [
+    "https://www.facebook.com/sigalcentredm"
+   ],
+   "source_url": "https://exa.ai/library/place/jhmz5szhpdm",
+   "notes": "Has website."
+  },
+  {
+   "name": "Cham Dental & Derma Clinics",
+   "area": "Ibn Khaldun",
+   "rating": 4.5,
+   "reviews": 3923,
+   "phone": "",
+   "email": "",
+   "website": "https://chamclinics.com/",
+   "website_status": "found",
+   "socials": [
+    "https://instagram.com/cham4dental?igshid=Y2ZmNzg0YzQ="
+   ],
+   "source_url": "https://chamclinics.com/",
+   "notes": "Has website. Brand: Cham. Phone not in cited source."
+  },
+  {
+   "name": "عيادات شام",
+   "area": "Al Faisaliyah",
+   "rating": 4.7,
+   "reviews": 1563,
+   "phone": "+966554445980",
+   "email": "",
+   "website": "https://chamclinics.com/",
+   "website_status": "found",
+   "socials": [
+    "https://instagram.com/cham4dental?igshid=Y2ZmNzg0YzQ="
+   ],
+   "source_url": "https://exa.ai/library/place/q0gfc23ns5w",
+   "notes": "Has website (group). Brand: Cham, branch row."
+  },
+  {
+   "name": "عيادات العلاج التخصصي لطب وتقويم الأسنان (SDTC)",
+   "area": "Al Mazruiyah",
+   "rating": 4.6,
+   "reviews": 614,
+   "phone": "+966582190806",
+   "email": "info@sdtc.com.sa",
+   "website": "http://sdtc.com.sa/",
+   "website_status": "found",
+   "socials": [
+    "https://facebook.com/1806796376316558"
+   ],
+   "source_url": "https://exa.ai/library/place/wc7x0ytcmz3",
+   "notes": "Has website."
+  },
+  {
+   "name": "عيادات رويا سمايل",
+   "area": "Al Mazruiyah",
+   "rating": 4.9,
+   "reviews": 70,
+   "phone": "+966563354403",
+   "email": "",
+   "website": "https://royasmile.sa/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/gwxlx4nw7t6",
+   "notes": "Has website. Conflict: Yalqa shows 35 reviews and phone +966501733221."
+  },
+  {
+   "name": "Creative Dental Center",
+   "area": "Uhud",
+   "rating": 4.5,
+   "reviews": 1634,
+   "phone": "+966920012148",
+   "email": "",
+   "website": "http://cmsc.com.sa/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/tj296qf25hm",
+   "notes": "Has website."
+  },
+  {
+   "name": "عيادات اهالينا الطبية - فرع الزهور",
+   "area": "Az Zuhur",
+   "rating": 4.6,
+   "reviews": 1654,
+   "phone": "+966920008758",
+   "email": "",
+   "website": "http://www.ahaleena.sa/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/r85swd4f0rq",
+   "notes": "Has website."
+  },
+  {
+   "name": "صفوة المهيدب لطب الاسنان",
+   "area": "Al Faisaliyah",
+   "rating": 4.4,
+   "reviews": 1251,
+   "phone": "+966550252503",
+   "email": "",
+   "website": "https://safwatalmuhaideb.com/branch/?id=Dammam_Al_Faisaliyah_Branch",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://safwatalmuhaideb.com/branch/?id=Dammam_Al_Faisaliyah_Branch",
+   "notes": "Has website. Brand: Safwat Al Muhaideb."
+  },
+  {
+   "name": "صفوة المهيدب لطب الاسنان",
+   "area": "Uhud",
+   "rating": 4.1,
+   "reviews": 919,
+   "phone": "+966502493222",
+   "email": "",
+   "website": "https://safwatalmuhaideb.com/branch/?id=Dammam_Uhud_Dist._Branch",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/p19w170cvcn",
+   "notes": "Has website. Brand branch row."
+  },
+  {
+   "name": "صفوة المهيدب لطب الاسنان",
+   "area": "Al Jalawiyah",
+   "rating": 4.4,
+   "reviews": 1472,
+   "phone": "+966507149054",
+   "email": "",
+   "website": "https://safwatalmuhaideb.com/branch/?id=Dammam_Al_Jaluwiyah_Branch",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/fj7jch5wf5g",
+   "notes": "Has website. Brand branch row."
+  },
+  {
+   "name": "Nova Dental Clinics",
+   "area": "Al Jalawiyah",
+   "rating": 4.2,
+   "reviews": 1565,
+   "phone": "+966543357890",
+   "email": "",
+   "website": "https://nova-clinics.com/branches-map",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://yalqa.com/en/p/nova-dental-clinics-40b1b62f",
+   "notes": "Group website exists, but branch listing website field is only a Google Form — weak listing, possible redesign/listing-fix lead."
+  },
+  {
+   "name": "Nova Dental Clinic Dammam",
+   "area": "Al Faisaliyah",
+   "rating": 4.5,
+   "reviews": 705,
+   "phone": "+966592064095",
+   "email": "",
+   "website": "https://nova-clinics.com/branches-map",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/w773k3847wn",
+   "notes": "Group website exists; branch listing points to a Google Form. Conflict: another listing shows 4.4/138."
+  },
+  {
+   "name": "المهيدب لطب الأسنان",
+   "area": "Al Faisaliyah",
+   "rating": 3.9,
+   "reviews": 623,
+   "phone": "+966555872770",
+   "email": "",
+   "website": "https://almuhaidibclinics.com/out/contact",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/5sflzl6n1rd",
+   "notes": "Has website, rating below good-lead bar."
+  },
+  {
+   "name": "Ram Clinics - عيادات رام",
+   "area": "Al Faisaliyah",
+   "rating": 4.0,
+   "reviews": 3158,
+   "phone": "+966920020011",
+   "email": "",
+   "website": "https://ramclinics.net/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://sehaguide.com/Ar/Item/21416/%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B1%D8%A7%D9%85-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-%D9%88%D8%AA%D9%82%D9%88%D9%8A%D9%85-%D8%A7%D9%84%D8%A2%D8%B3%D9%86%D8%A7%D9%86---%D8%A7%D9%84%D9%81%D9%8A%D8%B5%D9%84%D9%8A%D8%A9",
+   "notes": "Has website. Brand: Ram."
+  },
+  {
+   "name": "Ram Clinics - عيادات رام",
+   "area": "Al Muraikabat",
+   "rating": 4.2,
+   "reviews": 2792,
+   "phone": "+966920020011",
+   "email": "",
+   "website": "https://ramclinics.net/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://sehaguide.com/ar/Item/21413/%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B1%D8%A7%D9%85-%D9%84%D8%B7%D8%A8-%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86---%D8%AD%D9%8A-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA",
+   "notes": "Has website. Brand branch row."
+  },
+  {
+   "name": "Ram Clinics - عيادات رام",
+   "area": "Al Shati",
+   "rating": 4.4,
+   "reviews": 960,
+   "phone": "",
+   "email": "",
+   "website": "https://ramclinics.net/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://ramclinics.net/doctors/Dr.-Amani-Saad?lang=en",
+   "notes": "Has website. Brand branch row; phone not in cited source."
+  },
+  {
+   "name": "مجمع عيادات الدار البيضاء لطب الأسنان",
+   "area": "Al Muhammadiyah",
+   "rating": 4.7,
+   "reviews": 661,
+   "phone": "+966599222207",
+   "email": "",
+   "website": "https://aldaralbaidaclinics.com/doctor/6",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/5v8bj9f1brr",
+   "notes": "Official domain exists; listing still points to a temp URL."
+  },
+  {
+   "name": "مركز اضواء الحكمة لطب وتقويم الاسنان",
+   "area": "An Nakhil",
+   "rating": 4.4,
+   "reviews": 610,
+   "phone": "+966138320140",
+   "email": "",
+   "website": "https://adwaclinics.com/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/3jvt34175v7",
+   "notes": "Has website (second domain adwaa.org also appears)."
+  },
+  {
+   "name": "FACETEAM Dental & Facial clinics",
+   "area": "Al Aziziyah",
+   "rating": 5.0,
+   "reviews": 85,
+   "phone": "+966138991650",
+   "email": "",
+   "website": "http://faceteamclinics.com/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/0rl3l9nrznx",
+   "notes": "Has website."
+  },
+  {
+   "name": "Dr. Ahmed Al-Shal for Cosmetic Dentistry",
+   "area": "Al Shati",
+   "rating": 5.0,
+   "reviews": 74,
+   "phone": "+966548127962",
+   "email": "",
+   "website": "https://drelshall.com/",
+   "website_status": "found",
+   "socials": [
+    "https://instagram.com/dr.ahmed.elshall?utm_medium=copy_link"
+   ],
+   "source_url": "https://drelshall.com/",
+   "notes": "Has website; listing still points to Instagram."
+  },
+  {
+   "name": "عيادة الدكتور عبدالرحمن بن يحيا لطب الأسنان",
+   "area": "Hajar",
+   "rating": 5.0,
+   "reviews": 113,
+   "phone": "+966538588580",
+   "email": "",
+   "website": "https://www.drbinyahya.com/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://www.drbinyahya.com/",
+   "notes": "Has website; clinic site says Hajar, Dhahran."
+  },
+  {
+   "name": "AJ Smile Dental Center",
+   "area": "Al Aziziyah",
+   "rating": 4.7,
+   "reviews": 328,
+   "phone": "+966596698010",
+   "email": "",
+   "website": "http://www.ajsmile.net/",
+   "website_status": "found",
+   "socials": [
+    "https://facebook.com/631886810546604"
+   ],
+   "source_url": "https://exa.ai/library/place/78f0ndhcfrt",
+   "notes": "Has website."
+  },
+  {
+   "name": "Modern Dental Center",
+   "area": "Ghirnatah",
+   "rating": 4.4,
+   "reviews": 2001,
+   "phone": "+966138430243",
+   "email": "",
+   "website": "https://mdcdentalcenter.com/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/1nrvtr86611",
+   "notes": "Has website."
+  },
+  {
+   "name": "Gulf Asian Medical Center Dammam",
+   "area": "Al Souq",
+   "rating": 4.8,
+   "reviews": 186,
+   "phone": "+966920024365",
+   "email": "info@gamc.com.sa",
+   "website": "https://www.gamc.com.sa/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/l5scvwl07cp",
+   "notes": "Has website; multi-specialty, dental included."
+  },
+  {
+   "name": "Healthcare Polyclinic dammam",
+   "area": "Al Souq",
+   "rating": 4.6,
+   "reviews": 1388,
+   "phone": "+966920019387",
+   "email": "admin@healthcare.com.sa",
+   "website": "http://healthcare.com.sa/",
+   "website_status": "found",
+   "socials": [
+    "https://www.facebook.com/healthcaredammam"
+   ],
+   "source_url": "https://exa.ai/library/place/bwl5yr44qrs",
+   "notes": "Has website; multi-specialty. Conflict: Yalqa phone +966138085111."
+  },
+  {
+   "name": "Kahhal Medical Complex",
+   "area": "Al Hamra",
+   "rating": 4.4,
+   "reviews": 2597,
+   "phone": "+966138454355",
+   "email": "",
+   "website": "https://alkahhal.com.sa/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://exa.ai/library/place/ll7kcbfg3mn",
+   "notes": "Has website; mainly eye, dental included."
+  },
+  {
+   "name": "AL RYAN POLYCLINIC DAMMAM",
+   "area": "Al Khalij",
+   "rating": 4.5,
+   "reviews": 682,
+   "phone": "+966538505151",
+   "email": "info@ryanclinicdammam.com",
+   "website": "https://ryanclinicdammam.com/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://ryanclinicdammam.com/",
+   "notes": "Has website."
+  },
+  {
+   "name": "Dammam National Medical Complex",
+   "area": "Al Jalawiyah",
+   "rating": 4.5,
+   "reviews": 3056,
+   "phone": "",
+   "email": "",
+   "website": "",
+   "website_status": "unknown",
+   "socials": [],
+   "source_url": "https://exa.ai/library/places?ids=jhmz5szhpdm%2Cbk4wd1803x1%2C47gvvsp6jfj%2C0rcbcd0rhlp%2Cr85swd4f0rq%2Cwc7x0ytcmz3%2Cgwxlx4nw7t6%2Cbwl5yr44qrs%2C25zdg0l8r4f%2Cbqc5jqdtcfr",
+   "notes": "Website status not verified in this run — verify before any outreach."
+  },
+  {
+   "name": "Al Saif Medical Center مجمع السيف الطبي",
+   "area": "Al Buhayrah",
+   "rating": 4.2,
+   "reviews": 724,
+   "phone": "",
+   "email": "",
+   "website": "",
+   "website_status": "unknown",
+   "socials": [],
+   "source_url": "https://exa.ai/library/places?ids=8z2hgtzlj8d%2C4sn3p9xv3kn%2Cf5y54ggjhyy%2C0rl3l9nrznx%2C5v8bj9f1brr%2C0kx9wbhqgyh%2Crczkpshd3ck%2Cshwy50b1ydq%2C2ynrkbwqnn0%2C3jvt34175v7",
+   "notes": "Website status not verified."
+  },
+  {
+   "name": "المهيدب لطب الأسنان",
+   "area": "Al Muhammadiyah",
+   "rating": 4.3,
+   "reviews": 454,
+   "phone": "",
+   "email": "",
+   "website": "",
+   "website_status": "unknown",
+   "socials": [],
+   "source_url": "https://exa.ai/library/places?ids=8z2hgtzlj8d%2C4sn3p9xv3kn%2Cf5y54ggjhyy%2C0rl3l9nrznx%2C5v8bj9f1brr%2C0kx9wbhqgyh%2Crczkpshd3ck%2Cshwy50b1ydq%2C2ynrkbwqnn0%2C3jvt34175v7",
+   "notes": "Website status not verified for this branch."
+  },
+  {
+   "name": "Maple Clinics - عيادات ميبل لطب الأسنان",
+   "area": "Ar Rayyan",
+   "rating": 4.4,
+   "reviews": 213,
+   "phone": "",
+   "email": "",
+   "website": "",
+   "website_status": "unknown",
+   "socials": [],
+   "source_url": "https://exa.ai/library/places?ids=47gvvsp6jfj%2C1nrvtr86611%2Cwc7x0ytcmz3%2Cnzqd5jcjtv3%2C0rcbcd0rhlp%2Cbk4wd1803x1%2C3jvt34175v7%2Cjhmz5szhpdm%2C9c0ls1ntt8f%2C0bbglsyxnby",
+   "notes": "Website status not verified."
+  },
+  {
+   "name": "Avicena Dental ابن سينا لطب الأسنان",
+   "area": "Al Mazruiyah",
+   "rating": 3.9,
+   "reviews": 223,
+   "phone": "+966920009691",
+   "email": "",
+   "website": "https://ibnsinacenters.sa/branches/%d8%a7%d9%84%d9%85%d8%b2%d8%b1%d9%88%d8%b9%d9%8a%d8%a9/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://www.zavis.ai/sa/directory/dammam/dental/avicena-dental",
+   "notes": "Has website, rating below bar."
+  },
+  {
+   "name": "مجمع العناية لطب الأسنان",
+   "area": "Ash Shati Al Gharbi",
+   "rating": 4.3,
+   "reviews": 224,
+   "phone": "+966138418000",
+   "email": "info@medicalcareclinics.sa",
+   "website": "https://medicalcareclinics.sa/",
+   "website_status": "found",
+   "socials": [
+    "https://facebook.com/431679630184983"
+   ],
+   "source_url": "https://exa.ai/library/place/9c0ls1ntt8f",
+   "notes": "Has website (Yalqa listing still shows Instagram)."
+  },
+  {
+   "name": "Dar Al Hekmah Medical Center",
+   "area": "Al Shifa",
+   "rating": 3.6,
+   "reviews": 650,
+   "phone": "+966138253331",
+   "email": "",
+   "website": "https://linktr.ee/daralhekmahclinic",
+   "website_status": "social_or_form_only",
+   "socials": [
+    "https://facebook.com/538050909977353"
+   ],
+   "source_url": "https://exa.ai/library/place/b3wxvhxysrr",
+   "notes": "Social-only but rating below good-lead bar — Tier 2."
+  },
+  {
+   "name": "عيادات اللؤلؤة لطب الاسنان (Pearl Dental)",
+   "area": "Al Mazruiyah",
+   "rating": 4.2,
+   "reviews": 105,
+   "phone": "+966556310055",
+   "email": "",
+   "website": "",
+   "website_status": "unknown",
+   "socials": [],
+   "source_url": "https://magicpin.com/saudi-arabia/Dammam/Al-Mazruiyah/Healthcare/%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A4%D9%84%D8%A4%D8%A9-%D9%84%D8%B7%D8%A8-%D8%A7%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86/store/2287493",
+   "notes": "Website not verified; rating below bar in cited source."
+  },
+  {
+   "name": "عيادات الماس لطب وتقويم الأسنان",
+   "area": "Al Faisaliyah",
+   "rating": 4.1,
+   "reviews": 355,
+   "phone": "",
+   "email": "",
+   "website": "",
+   "website_status": "unknown",
+   "socials": [],
+   "source_url": "https://exa.ai/library/places?ids=gjrjd0wd6rw%2C5sflzl6n1rd%2Cv0b92cxqf4w%2C6gq422ns638%2C3fcqfhwq9xg%2Cw773k3847wn%2Cq0gfc23ns5w%2C471j97zdvbj%2Ckp5mkfknnh3%2Crrlprl1nj9s&lang=ar",
+   "notes": "Website status not verified; rating below bar."
+  },
+  {
+   "name": "مجمع عيادات سر الابتسامة",
+   "area": "Al Faisaliyah",
+   "rating": 4.0,
+   "reviews": 634,
+   "phone": "+966920008793",
+   "email": "",
+   "website": "",
+   "website_status": "unknown",
+   "socials": [],
+   "source_url": "https://www.sehaguide.com/ar/Item/21422/%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B3%D8%B1-%D8%A7%D9%84%D8%A5%D8%A8%D8%AA%D8%B3%D8%A7%D9%85%D9%87-%D9%84%D8%B7%D8%A8-%D9%88%D8%AA%D9%82%D9%88%D9%8A%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86",
+   "notes": "Website status not verified; rating below bar."
+  },
+  {
+   "name": "Eva Clinics",
+   "area": "Dammam",
+   "rating": null,
+   "reviews": null,
+   "phone": "+966555076683",
+   "email": "wecare@evaclinics.com.sa",
+   "website": "https://evaclinics.com.sa",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://linkedin.com/company/eva-clinics",
+   "notes": "Has website; rating not in cited source."
+  },
+  {
+   "name": "Smile Secret Clinics",
+   "area": "Dammam",
+   "rating": null,
+   "reviews": null,
+   "phone": "+966569044787",
+   "email": "",
+   "website": "https://www.smilescret.com/?lang=en",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://www.smilescret.com/?lang=en",
+   "notes": "Has website; rating not in cited source."
+  },
+  {
+   "name": "مجمع المزايا المتقدمة الطبي",
+   "area": "Uhud",
+   "rating": null,
+   "reviews": null,
+   "phone": "+966553201531",
+   "email": "",
+   "website": "https://mazayaclinics.net/",
+   "website_status": "found",
+   "socials": [],
+   "source_url": "https://mazayaclinics.net/",
+   "notes": "Has website; rating not in cited source."
+  }
+ ]
+}
